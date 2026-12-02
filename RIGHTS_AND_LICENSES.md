@@ -27,8 +27,9 @@ tree, but the native IPA contains ahead-of-time translated game logic. A
 ROM-free package does not by itself resolve the legal or licensing status of
 that translated code.
 
-SnapPad should therefore be described as source-available community software,
-not as broadly relicensed open-source game code. The v0.1.0 authorization does
+SnapPad's own integration code is released under the [GNU GPL v3](LICENSE).
+The combined tree should not be described as broadly relicensed open-source
+game code. The v0.1.0 authorization does
 not extend to paid access, commercial licensing, TestFlight, App Store, or
 other official-store distribution. Obtain independent legal advice before
 expanding distribution.

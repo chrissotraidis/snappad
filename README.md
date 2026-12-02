@@ -229,8 +229,8 @@ and their contributors. Each project keeps its own copyright and license terms.
 
 The pinned Pokémon Snap decompilation has no general root license. A ROM-free
 package does not by itself establish redistribution permission, and static
-recompilation may still embody translated game logic. SnapPad is
-source-available community software. The maintainer explicitly authorized the
+recompilation may still embody translated game logic. SnapPad's own code is
+released under the [GNU GPL v3](LICENSE). The maintainer explicitly authorized the
 free v0.1.0 source snapshot and unsigned ROM-free IPA on 28 August 2026 and
 Preview 2 on 31 August 2026. Those decisions do not grant rights in upstream code
 or Nintendo material and are not legal advice. See
