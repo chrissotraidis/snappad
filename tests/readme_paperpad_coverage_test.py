@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Protect the applicable PaperPad README experience in SnapPad's README."""
+"""Protect the applicable PaperPad README experience in SnapPad's README and guides."""
 
 from pathlib import Path
 
@@ -9,28 +9,31 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    player_guide = (ROOT / "docs/PLAYER-GUIDE.md").read_text(encoding="utf-8")
+    building = (ROOT / "docs/BUILDING.md").read_text(encoding="utf-8")
     required = {
-        "status boundary": "## Current status",
-        "supported input": "## Supported game input",
-        "install path": "## Install on iPhone or iPad",
-        "developer path": "## Build from source",
-        "first launch": "## First launch",
-        "touch/settings": "## Touch controls and settings",
-        "bindings": "### Keyboard and controller bindings",
-        "diagnostics": "## Diagnostics and bug reports",
-        "ROM-free graph": "## Reproducible and private by construction",
-        "FAQ": "## Frequently asked questions",
-        "credits": "## Credits and design references",
-        "rights": "## Legal and rights boundary",
+        "status boundary": (readme, "## Current status"),
+        "install path": (readme, "## Get SnapPad"),
+        "PadMint help anchor": (readme, '<a id="build-from-source"></a>'),
+        "FAQ": (readme, "## Frequently asked questions"),
+        "diagnostics": (readme, "## Report a problem"),
+        "rights": (readme, "## License"),
+        "supported input": (player_guide, "## Supported game input"),
+        "first launch": (player_guide, "## First launch"),
+        "touch/settings": (player_guide, "## Touch controls and settings"),
+        "bindings": (player_guide, "### Keyboard and controller bindings"),
+        "diagnostics detail": (player_guide, "## Diagnostics and bug reports"),
+        "developer path": (building, "## Build from source"),
+        "ROM-free graph": (building, "## Reproducible and private by construction"),
     }
-    for label, marker in required.items():
-        if marker not in readme:
-            raise SystemExit(f"README lost PaperPad-derived {label}: {marker}")
-    for boundary in ("Public downloads are paused", "never downloads game data", "one Simulator",
-                     "no current public SnapPad IPA or PadMint release recipe",
-                     "Its old Preview 3 download links are retired"):
+    for label, (text, marker) in required.items():
+        if marker not in text:
+            raise SystemExit(f"README or its guides lost PaperPad-derived {label}: {marker}")
+    for boundary in ("never downloads game data", "Releases publish no app"):
         if boundary not in readme:
             raise SystemExit(f"README lost honest boundary: {boundary}")
+    if "one Simulator" not in building:
+        raise SystemExit("Build guide lost honest boundary: one Simulator")
     for stale_claim in ("SnapPad Preview 3 release", "Preview 3 available",
                         "The GitHub release is an", "The first release is distributed"):
         if stale_claim in readme:
