@@ -6,7 +6,7 @@
 > installation and saves. The steps below are for a personal IPA you built
 > yourself, not a download available from this page.
 
-[Private source-build instructions](../README.md#build-from-source) require a
+[Private source-build instructions](BUILDING.md) require a
 Mac and your own supported ROM. Keep the personal build and game files private.
 An unsigned IPA must be re-signed for your device before installation; this is
 not an App Store or TestFlight route.

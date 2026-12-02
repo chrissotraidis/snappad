@@ -383,3 +383,41 @@ gameplay cadence band on one Simulator at a time. Rebuild
 with `SNAPPAD_APPLE_TEAM_ID` and install on physical hardware as soon as a
 development identity and connected iPad/iPhone exist. Return to P4 full-game
 compatibility after the mobile product boundary is accepted.
+
+## Install and target status from the Preview 3 README
+
+This summary sat in the README until December 2026. The current release and its checks are in the [README](../README.md#current-status) and the [release notes](https://github.com/chrissotraidis/snappad/releases).
+
+| Option | Status | What to do |
+|---|---|---|
+| Local iPhone or iPad build | **Source workflow** | Follow the source instructions below with your own supported ROM and Apple Development team. Keep the personal build private. |
+| iPhone or iPad Simulator | **Available now** | Follow the build steps below. Simulator is suitable for development and UI/runtime testing, not a substitute for physical-device acceptance. |
+| Apple Silicon macOS | **Available now** | Build locally from source and supply your own supported ROM. There is no signed or notarized public download. |
+| TestFlight / App Store | **Not available** | Neither channel is offered; previous GitHub IPAs are also retired. |
+
+On 31 August 2026, the Preview 3 candidate passed its ROM-free bundle audit and
+ran on a physical 12.9-inch iPad Pro with iPadOS 26.6. The supported ROM was
+recognized from private app storage, Metal created the native Retina drawable,
+audio started through the verified RSP path, and the maintainer completed
+Beach photo selection, Professor Oak scoring, and next-course progression.
+Preview 3 also adds a diagnostics/support submenu and a narrowly scoped iOS
+controller-routing repair. The reported PS5 and MCON hardware remains a
+follow-up validation target because those controllers were not available.
+
+The same statically recompiled core now runs on macOS, iPadOS, and iOS. Progress is accepted from observed game behavior and retained evidence—not merely from successful compilation.
+
+| Target | Current status |
+|---|---|
+| Apple Silicon macOS | Current desktop product boundary accepted: native first-play photograph/scoring loop, FlashRAM save/reload, measured cadence, clean exit, and 60-minute transition soak |
+| iPad Simulator | PaperPad-derived layout, native two-finger viewfinder/shutter, first-play flow, save, termination, and Continue reload accepted |
+| iPhone Simulator | Compact touch layout, per-control gameplay input, native settings/reset, fresh title/name/Oak flow, cross-device save, cadence, and background/foreground audio accepted |
+| Physical iPad | Preview 3 signed development build, Beach photo review, Oak scoring, and next-course progression accepted by the maintainer on a 12.9-inch iPad Pro running iPadOS 26.6 |
+| Physical iPhone | ARM64 device build and shared mobile input path are available; dedicated hands-on iPhone acceptance remains limited |
+| Public binary distribution | **Paused**; previous Preview 3 and earlier IPAs are retired, not public downloads |
+
+The current mobile build fixes phone-specific input/lifecycle defects discovered during acceptance: quick analog flicks are retained across one complete game update, backgrounding suspends and clears queued audio before a clean foreground resume, and A/Start taps are emitted as single action edges so one touch produces one menu or name-entry action while the other controls retain true hold behavior.
+
+See [Current status](STATUS.md), [Product requirements](PRD.md), [Goal loop](GOAL-LOOP.md), and [Release readiness](RELEASE-READINESS.md) for the dated evidence and remaining gates.
+
+Physical-device work can continue on a signing-capable Mac using the
+[data-preserving acceptance handoff](PHYSICAL-DEVICE-ACCEPTANCE.md).

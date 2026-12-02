@@ -37,3 +37,7 @@ The application-support/Metal path helper is source-derived but excluded from
 exact parity because SnapPad adds explicit framework/C-library includes and
 expanded guard formatting. Its behavior remains covered by Apple syntax and
 bundle builds.
+
+## Design references
+
+Its Apple shell, touch layout, persistent menu, modal input lifecycle, controller ownership, build discipline, diagnostics, and evidence model are deliberately adapted from the pinned PaperPad implementation. Pokémon Snap-specific timing, input, audio, save, overlay, and gameplay behavior is accepted separately rather than assumed from PaperPad.
