@@ -1,5 +1,9 @@
 # SnapPad status
 
+## To do: week of 7 December 2026
+
+1. **Windows builds ([#12](https://github.com/chrissotraidis/snappad/pull/12)).** They wait on PadMint publishing its Windows IDO, binutils, Rabbitizer and asm-processor builds, which is Chris's decision (decision 2 in PadMint's [REMAINING.md](https://github.com/chrissotraidis/padmint/blob/main/docs/REMAINING.md)).
+
 Updated: 2026-08-31
 
 ## Current gate
