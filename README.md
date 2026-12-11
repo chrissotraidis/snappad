@@ -84,12 +84,12 @@ The supported ROM, first launch, controls and settings are covered in the
 
 ## Current status
 
-SnapPad 0.2.4 is the current release. It gives the Mac app SnapPad's own icon
-in Finder and the Dock. The iPhone and iPad app is the same as in 0.2.3, which
-makes the game come up the right way up and fill the screen when an iPad shows
-SnapPad on a TV or monitor. In November 2026 0.2.3 was installed over the
-previous build on an iPad Pro connected to a 1280×720 TV, with saves kept, and
-played with a controller.
+SnapPad 0.2.5 is the current release. It adds retry and resume handling for
+interrupted or partial MIPS binutils downloads ([#22](https://github.com/chrissotraidis/snappad/pull/22))
+and the private Windows ROM-to-module backend ([#12](https://github.com/chrissotraidis/snappad/pull/12)).
+The iPhone, iPad and Mac game code is unchanged from 0.2.4 (and 0.2.3 on iOS,
+which was installed over the previous build on an iPad Pro connected to a
+1280×720 TV in November 2026, with saves kept, and played with a controller).
 
 - **iPad:** on 31 August 2026 a signed build on a 12.9-inch iPad Pro (iPadOS
   26.6) completed Beach photo selection, Professor Oak's scoring and progression
